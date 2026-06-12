@@ -1,0 +1,112 @@
+[
+  {
+    "id": "under_10",
+    "label": "Under 10",
+    "min_age": 5,
+    "max_age": 9,
+    "focus": [
+      "Growth + steady energy (avoid restrictive diets).",
+      "Skill-building sports: prioritize fun, coordination, and recovery sleep.",
+      "Consistent meals/snacks around activity to prevent 'crash' hunger."
+    ],
+    "key_nutrients": [
+      "Calcium + Vitamin D (bone building).",
+      "Iron (energy + attention; watch picky eaters).",
+      "Protein spread across the day (muscle repair).",
+      "Omega-3 fats (brain + inflammation support)."
+    ],
+    "daily_habits": [
+      "3 meals + 1–2 snacks daily; add a snack on training days.",
+      "Hydration: water with each meal + before/after sport.",
+      "Aim for: 1–2 palm-sized protein servings/day (kid palm).",
+      "Include a calcium-rich food 2–3x/day.",
+      "Bedtime consistency: often 9–11 hours/night."
+    ],
+    "snack_ideas": [
+      "Yogurt + fruit",
+      "Peanut/almond butter on toast + banana",
+      "Cheese + whole-grain crackers",
+      "Hummus + carrots/cucumber",
+      "Milk or fortified soy drink + a small granola bar"
+    ],
+    "red_flags": [
+      "Frequent fatigue, dizziness, or shortness of breath during sport.",
+      "Very limited diet, poor weight gain, or frequent injuries.",
+      "Persistent tummy issues or constipation impacting appetite."
+    ]
+  },
+  {
+    "id": "pre_teens",
+    "label": "Pre-teens",
+    "min_age": 10,
+    "max_age": 12,
+    "focus": [
+      "Growth spurts begin: appetite can jump—plan nutrient-dense snacks.",
+      "Bone loading increases; prioritize calcium/Vit D.",
+      "Introduce simple performance routines (pre/post practice snacks)."
+    ],
+    "key_nutrients": [
+      "Calcium + Vitamin D (bone density).",
+      "Iron (especially if activity is high).",
+      "Carbs (fuel) + protein (repair).",
+      "Magnesium + Zinc (muscle function)."
+    ],
+    "daily_habits": [
+      "Pre-practice (60–90 min): carb + a little protein.",
+      "Post-practice (within 60 min): carb + protein.",
+      "Add an extra mini-meal on double-activity days.",
+      "Hydration: water; electrolyte drink only if >90 min intense heat.",
+      "Keep ultra-processed 'sports snacks' occasional."
+    ],
+    "snack_ideas": [
+      "Turkey/cheese sandwich half + fruit",
+      "Greek yogurt + honey + berries",
+      "Oatmeal made with milk + raisins",
+      "Smoothie: milk/soy + banana + peanut butter",
+      "Rice cakes + nut butter + apple slices"
+    ],
+    "red_flags": [
+      "Skipping meals (especially breakfast) and struggling at training.",
+      "Frequent headaches, cramps, or unusually slow recovery.",
+      "No plan for B12/iron if vegetarian/vegan."
+    ]
+  },
+  {
+    "id": "teenagers",
+    "label": "Teenagers",
+    "min_age": 13,
+    "max_age": 19,
+    "focus": [
+      "Peak growth + higher load: under-fueling is common.",
+      "Support muscle gain and bone health—avoid fad diets.",
+      "Build structure: fueling, hydration, sleep, recovery."
+    ],
+    "key_nutrients": [
+      "Protein (spread across meals).",
+      "Carbohydrates (training fuel).",
+      "Iron (high risk in menstruating/endurance athletes).",
+      "Calcium + Vitamin D.",
+      "Healthy fats."
+    ],
+    "daily_habits": [
+      "Eat breakfast daily.",
+      "Aim for protein in each meal.",
+      "Plan 1–3 snacks on training days.",
+      "Hydration: check urine color (pale straw = good).",
+      "Sleep 8–10 hours.",
+      "Be cautious with supplements (fat burners, pre-workouts)."
+    ],
+    "snack_ideas": [
+      "Chocolate milk or milk + banana",
+      "Wrap: chicken/tuna/tofu + veggies",
+      "Trail mix (nuts + dried fruit) + yogurt",
+      "Pasta salad cup + cheese",
+      "Bean burrito + salsa"
+    ],
+    "red_flags": [
+      "Rapid weight loss, missed periods, stress fractures.",
+      "Using stimulants/pre-workouts/weight-cutting products.",
+      "Persistent low mood, food anxiety, or disordered eating."
+    ]
+  }
+]
