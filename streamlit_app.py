@@ -3,6 +3,7 @@
 
 import logging
 import streamlit as st
+from pathlib import Path
 
 from guidance import Guidance
 from repository import load_guidance
@@ -10,6 +11,10 @@ from renderers import render_terminal
 from service import pick_group
 
 logger = logging.getLogger("sporty.streamlit")
+
+# Ensure we're loading nutrition.json from the correct path
+import os
+os.chdir(Path(__file__).parent)
 
 # Page configuration
 st.set_page_config(
