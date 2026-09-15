@@ -4,17 +4,43 @@
 import logging
 import streamlit as st
 from pathlib import Path
+import sys
 
 from guidance import Guidance
-from repository import load_guidance
-from renderers import render_terminal
 from service import pick_group
 
 logger = logging.getLogger("sporty.streamlit")
 
-# Ensure we're loading nutrition.json from the correct path
-import os
-os.chdir(Path(__file__).parent)
+# Fix path for nutrition.json on both local and Streamlit Cloud
+app_dir = Path(__file__).parent.resolve()
+sys.path.insert(0, str(app_dir))
+nutrition_path = app_dir / "nutrition.json"
+
+# Custom load_guidance with explicit path
+import json
+
+@st.cache_data
+def load_guidance():
+    """Load guidance from nutrition.json with explicit path resolution."""
+    path = nutrition_path
+    logger.info("Loading guidance from: %s", path)
+    
+    if not path.exists():
+        error_msg = f"nutrition.json not found at {path}"
+        logger.error(error_msg)
+        st.error(f"❌ {error_msg}")
+        st.stop()
+    
+    try:
+        raw_items = json.loads(path.read_text(encoding="utf-8"))
+        items = [Guidance(**item) for item in raw_items]
+        logger.info("Loaded %s guidance group(s)", len(items))
+        return items
+    except Exception as e:
+        error_msg = f"Failed to load guidance: {e}"
+        logger.error(error_msg)
+        st.error(f"❌ {error_msg}")
+        st.stop()
 
 # Page configuration
 st.set_page_config(
