@@ -19,6 +19,17 @@ A tiny Python CLI that prints age-based nutrition guidance for sporty kids.
 
 ## Run it
 
+### 🌐 Web App (Recommended)
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+Opens in your browser at `http://localhost:8501`
+
+### 📱 CLI (Legacy)
+
 Interactive mode:
 
 ```bash
@@ -65,3 +76,9 @@ In pattern-ish terms, the project now uses:
 ## Environment
 
 This project does not currently require environment variables, but a `.env` file has been added as a local placeholder for future config.
+
+## Deployment
+
+The Streamlit web app can be deployed to **Streamlit Cloud** with zero infrastructure costs.
+
+See [`STREAMLIT_DEPLOYMENT.md`](./STREAMLIT_DEPLOYMENT.md) for step-by-step deployment instructions.
